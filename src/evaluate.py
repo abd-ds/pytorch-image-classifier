@@ -45,7 +45,7 @@ def evaluate(config: dict, output_dir: Path) -> dict:
     figure.savefig(output_dir / "confusion_matrix.png", dpi=130, bbox_inches="tight")
 
     # The first test images, not hand-picked ones.
-    figure, axes = plt.subplots(2, 6, figsize=(12, 4.6))
+    figure, axes = plt.subplots(2, 6, figsize=(12, 5.4))
     for index, axis in enumerate(axes.flat):
         axis.imshow(images[index].permute(1, 2, 0))
         correct = predictions[index] == labels[index]
