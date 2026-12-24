@@ -1,0 +1,15 @@
+seed: 42
+data_dir: data
+checkpoint: checkpoints/best.pt
+
+image_size: 96          # CIFAR-10 images are upscaled from 32x32
+val_size: 5000          # held out from the 50,000 training images
+batch_size: 128
+
+freeze_until: layer3    # layers before this one keep their ImageNet weights
+epochs: 4
+patience: 2             # stop after this many epochs without improvement
+backbone_lr: 0.0003
+head_lr: 0.003
+weight_decay: 0.01
+label_smoothing: 0.1
